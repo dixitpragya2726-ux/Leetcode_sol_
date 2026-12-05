@@ -224,6 +224,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [1472-design-browser-history](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1472-design-browser-history) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2000-reverse-prefix-of-word) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
 | ------- |
@@ -305,6 +306,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3707-equal-score-substrings](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3707-equal-score-substrings) |
 | [3838-weighted-word-mapping](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3884-first-matching-character-from-both-ends) |
@@ -369,6 +371,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3838-weighted-word-mapping) |
 ## Memoization
