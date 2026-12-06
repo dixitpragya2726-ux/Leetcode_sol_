@@ -26,6 +26,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0322-coin-change](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0322-coin-change) |
 | [0414-third-maximum-number](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0416-partition-equal-subset-sum) |
+| [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
 | [0746-min-cost-climbing-stairs](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0746-min-cost-climbing-stairs) |
@@ -219,6 +220,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0020-valid-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1472-design-browser-history](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1472-design-browser-history) |
@@ -246,6 +248,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0160-intersection-of-two-linked-lists](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0389-find-the-difference](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0389-find-the-difference) |
+| [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0992-subarrays-with-k-different-integers) |
 | [1189-maximum-number-of-balloons](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1189-maximum-number-of-balloons) |
@@ -518,4 +521,8 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 |  |
 | ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3737-count-subarrays-with-majority-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
