@@ -75,6 +75,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3838-weighted-word-mapping](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3838-weighted-word-mapping) |
@@ -161,6 +162,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3345-smallest-divisible-digit-product-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3360-stone-removal-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3783-mirror-distance-of-an-integer) |
@@ -359,6 +361,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -443,6 +446,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Quickselect
 |  |
