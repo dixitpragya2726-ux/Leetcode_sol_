@@ -171,6 +171,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3871-count-commas-in-range-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -325,6 +326,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3707-equal-score-substrings](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3707-equal-score-substrings) |
 | [3838-weighted-word-mapping](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -393,6 +395,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3894-traffic-signal-color) |
 ## Memoization
 |  |
 | ------- |
