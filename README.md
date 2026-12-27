@@ -227,6 +227,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0020-valid-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
@@ -284,6 +285,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0155-min-stack) |
 | [1472-design-browser-history](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
