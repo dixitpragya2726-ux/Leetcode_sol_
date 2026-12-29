@@ -30,6 +30,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0912-sort-an-array) |
@@ -231,6 +232,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0234-palindrome-linked-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1472-design-browser-history](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1472-design-browser-history) |
 | [1544-make-the-string-great](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1544-make-the-string-great) |
@@ -385,6 +387,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2180-count-integers-with-even-digit-sum) |
