@@ -47,6 +47,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [1732-find-the-highest-altitude](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1732-find-the-highest-altitude) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2090-k-radius-subarray-averages) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -265,6 +266,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [1189-maximum-number-of-balloons](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1189-maximum-number-of-balloons) |
 | [1248-count-number-of-nice-subarrays](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1331-rank-transform-of-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2295-replace-elements-in-an-array) |
 | [2784-check-if-array-is-good](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2784-check-if-array-is-good) |
@@ -313,6 +315,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [1544-make-the-string-great](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2063-vowels-of-all-substrings](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2063-vowels-of-all-substrings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -416,6 +419,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0992-subarrays-with-k-different-integers) |
 | [1189-maximum-number-of-balloons](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1189-maximum-number-of-balloons) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2833-furthest-point-from-origin](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/2833-furthest-point-from-origin) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/3737-count-subarrays-with-majority-element-i) |
