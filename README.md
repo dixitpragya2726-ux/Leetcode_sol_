@@ -554,4 +554,8 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
