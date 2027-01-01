@@ -110,6 +110,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0287-find-the-duplicate-number) |
 | [1208-get-equal-substrings-within-budget](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1208-get-equal-substrings-within-budget) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -558,4 +559,8 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
