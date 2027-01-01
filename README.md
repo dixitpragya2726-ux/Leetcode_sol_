@@ -142,6 +142,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0070-climbing-stairs](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0168-excel-sheet-column-title) |
+| [0227-basic-calculator-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0342-power-of-four) |
@@ -231,6 +232,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0143-reorder-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0155-min-stack) |
+| [0227-basic-calculator-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
@@ -308,6 +310,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0022-generate-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0168-excel-sheet-column-title) |
+| [0227-basic-calculator-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0227-basic-calculator-ii) |
 | [0389-find-the-difference](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0392-is-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1189-maximum-number-of-balloons) |
