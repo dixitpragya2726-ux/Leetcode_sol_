@@ -28,6 +28,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0414-third-maximum-number](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0503-next-greater-element-ii) |
 | [0561-array-partition](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
@@ -235,6 +236,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0227-basic-calculator-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -558,6 +560,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0503-next-greater-element-ii) |
 ## Graph Theory
 |  |
 | ------- |
