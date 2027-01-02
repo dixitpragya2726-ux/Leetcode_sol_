@@ -32,6 +32,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0561-array-partition](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0912-sort-an-array) |
@@ -239,6 +240,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | [0503-next-greater-element-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0739-daily-temperatures) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1472-design-browser-history](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1472-design-browser-history) |
 | [1544-make-the-string-great](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/1544-make-the-string-great) |
@@ -563,6 +565,7 @@ Solving LeetCode one problem at a time. Documenting my DSA journey in C++
 | ------- |
 | [0496-next-greater-element-i](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/dixitpragya2726-ux/Leetcode_sol_/tree/master/0739-daily-temperatures) |
 ## Graph Theory
 |  |
 | ------- |
